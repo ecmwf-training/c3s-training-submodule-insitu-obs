@@ -4,3 +4,10 @@ numpy
 matplotlib
 xarray
 cartopy
+
+scipy
+pandas
+pyproj
+requests
+netCDF4
+dask
